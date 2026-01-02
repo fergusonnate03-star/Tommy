@@ -1,0 +1,191 @@
+*{
+    padding: 0;
+    margin: 0;
+   box-sizing: border-box;
+}
+.container{
+max-width: 1220px;
+margin: 0 auto;
+}
+body{
+    background-color: #EDF3F8;
+}
+header{
+    padding: 40 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #36536B;
+    font-weight: 700;
+}
+.btn{
+    padding: 16px 24px;
+    border-radius: 30px;
+    color: white;
+    border: none;
+    font-size: 18px;
+    background-color: #BA4270;
+}
+.menyu-btn{
+    font-size: 24px;
+    border: none;
+    background-color: inherit;
+    display: none;
+}
+.hero{
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.hero h1{
+font-weight: 700;
+font-size: 72px;
+line-height: 72px;
+letter-spacing: -0.55px;
+color: #36536B;
+width: 546px;
+
+
+}
+.super{
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.yozuv h2{
+font-weight: 400;
+font-size: 48px;
+line-height: 56px;
+letter-spacing: -0.37px;
+color: #36536B;
+margin-top: 30px;
+
+
+
+}
+.yozuv p{
+font-weight: 400;
+font-size: 15px;
+line-height: 28px;
+letter-spacing: 0px;
+color: #6C8294;
+
+}
+.card{
+    width: 350px;
+    padding: 10px;
+    text-align: center;
+}
+.card h3{
+    margin-top: 20px;
+    color: #36536B;
+}
+.cards-box{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 30px;
+}
+.karobka{
+padding: 40px 0;
+display: flex;
+align-items: center;
+background-color: #1B262F;
+gap: 15px;
+
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    color: white;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #FBFCFE;
+    
+}
+@media(max-width:650px) {
+
+nav{
+    display: none;
+}
+
+
+header{
+    padding: 40px;
+}
+.menyu-btn{
+    display: block;
+
+}
+.hero{
+    flex-direction: column-reverse;
+    
+}
+.hero img{
+    width: 60%;
+}
+.hero h1{
+    font-size: 32px;
+    text-align: center;
+    width: 90%;
+    line-height: 36px;
+    
+}
+.super{
+    flex-direction: column-reverse;
+}
+.super img{
+    width:60%
+
+
+
+
+}
+.yozuv h2{
+    font-size: 36px;
+    text-align: center;
+   
+    line-height: 36px;
+}
+.yozuv p{
+    font-size: 15px;
+    text-align: center;
+ 
+    line-height: 28px;
+}
+.cards-box{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+.container{
+    flex-wrap: wrap;
+}
+.karobka{
+    padding: 40px;
+}
+.karobka{
+width: 375px;
+height: 353px;
+top: 1973px;
+left: -1px;
+
+
+}
+}
